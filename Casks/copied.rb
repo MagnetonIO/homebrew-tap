@@ -1,6 +1,6 @@
 cask "copied" do
-  version "1.3.3,18"
-  sha256 "009beae4214d7e4c4a6e16804c3bcf38c4185f90bcdde368243861349026dff5"
+  version "1.3.5,21"
+  sha256 "57c26c9b1b5ff43d93faeb39c27b097f1ea07574ffed32d8d095d3cce9012b5b"
 
   url "https://github.com/MagnetonIO/copied-app/releases/download/v#{version.csv.first}/Copied-v#{version.csv.first}-build#{version.csv.second}.pkg"
   name "Copied"
